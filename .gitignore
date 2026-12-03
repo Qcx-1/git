@@ -1,0 +1,33 @@
+# WorkBuddy workspace data
+.workbuddy/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+build/
+*.log
+
+# Java / Maven / Gradle
+target/
+.gradle/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
